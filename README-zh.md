@@ -14,7 +14,7 @@ Swift API 可处理 `CVPixelBuffer` 视频帧和 `CGImage` 图像，适用于图
   <img src="assets/anime4k-compare.png" alt="Anime4K enhancement comparison in CinePlayer" width="720">
 </p>
 
-上方对比图来自 [CinePlayer](https://github.com/cinemore/CinePlayer)。CinePlayer 使用 Anime4KMetal 实现 Anime4K 风格的动漫超分和 A/B 对比。
+上方对比图来自 [CinePlayer](https://github.com/cinemore/CinePlayer-Apple)。CinePlayer 使用 Anime4KMetal 实现 Anime4K 风格的动漫超分和 A/B 对比。
 
 ## 要求
 

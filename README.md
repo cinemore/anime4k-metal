@@ -19,7 +19,7 @@ shader file management.
 </p>
 
 The comparison above is captured from
-[CinePlayer](https://github.com/cinemore/CinePlayer), which uses Anime4KMetal
+[CinePlayer](https://github.com/cinemore/CinePlayer-Apple), which uses Anime4KMetal
 for Anime4K-style anime super-resolution and A/B comparison.
 
 ## Requirements
